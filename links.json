@@ -42,6 +42,10 @@
   "sections": [{
     "title": "Books",
     "links": [{
+      "title": "Data Munging with Perl [2ed]",
+      "subtitle": "Back after 25 years. New Perl. New CPAN. New data formats.",
+      "link": "https://perlschool.com/books/data-munging/"
+    }, {
       "title": "What to Ask Your Website Company",
       "subtitle": "Things to consider. Questions to ask. Red flags to avoid",
       "link": "https://websiteguide.davecross.co.uk/"
