@@ -6,6 +6,7 @@
   "site_url": "https://links.davecross.co.uk/",
   "desc": "Old geek.\nMaking things from software since the last millennium.\nWriting the occasional book.\nSome of this stuff is even useful.",
   "ga4": "G-KHXQ2SWP9P",
+  "utm": {},
   "social": [{
     "service": "ko-fi"
   }, {
@@ -45,6 +46,7 @@
   "sections": [{
     "title": "Books",
     "links": [{
+      "new": 1,
       "title": "Data Munging with Perl [2ed]",
       "subtitle": "Back after 25 years. New Perl. New CPAN. New data formats.",
       "link": "https://perlschool.com/books/data-munging/"
