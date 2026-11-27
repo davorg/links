@@ -11,6 +11,9 @@
   }, {
     "service": "github"
   }, {
+    "service": "substack",
+    "handle" : "davecross"
+  }, {
     "service": "threads"
   }, {
     "service": "bluesky",
@@ -64,10 +67,6 @@
   }, {
     "title": "Writing",
     "links": [{
-      "title": "One Thing at a Time",
-      "subtitle": "An infrequent Substack newsletter",
-      "link": "https://onething.davecross.co.uk/"
-    }, {
       "title": "Perl Hacks",
       "subtitle": "Stuff about Perl",
       "link": "https://perlhacks.com/"
