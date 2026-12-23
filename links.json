@@ -4,7 +4,7 @@
   "image": "davorg.jpg",
   "og_image": "og.png",
   "site_url": "https://links.davecross.co.uk/",
-  "desc": "Old geek.\nMaking things from software since the last millennium.\nWriting the occasional book.\nSome of this stuff is even useful.",
+  "desc": "Programmer, writer and accidental royal historian.\nMaking things with software since the last millennium.\nSome of them are even useful.",
   "ga4": "G-KHXQ2SWP9P",
   "utm": {},
   "social": [{
@@ -13,7 +13,7 @@
     "service": "github"
   }, {
     "service": "substack",
-    "handle" : "davecross"
+    "url": "https://onething.davecross.co.uk/"
   }, {
     "service": "threads"
   }, {
@@ -44,6 +44,17 @@
     "service": "lastfm"
   }],
   "sections": [{
+    "title": "Newsletters",
+    "links": [{
+      "title": "Line of Succession newsletter",
+      "subtitle": "Royal history, family trees and constitutional oddities. Every Wednesday.",
+      "link": "https://blog.lineofsuccession.co.uk/"
+    }, {
+      "title": "One Thing at a Time",
+      "subtitle": "A monthly attempt to concentrate on one of my many projects.",
+      "link": "https://onething.davecross.co.uk/"
+    }]
+  }, {
     "title": "Books",
     "links": [{
       "new": 1,
@@ -51,80 +62,94 @@
       "subtitle": "Back after 25 years. New Perl. New CPAN. New data formats.",
       "link": "https://perlschool.com/books/data-munging/"
     }, {
+      "title": "GitHub Actions Essentials",
+      "subtitle": "Automate builds, tests and deployments on GitHub.",
+      "link": "https://actions.davecross.co.uk/"
+    }, {
       "title": "What to Ask Your Website Company",
       "subtitle": "Things to consider. Questions to ask. Red flags to avoid",
       "link": "https://websiteguide.davecross.co.uk/"
     }, {
       "title": "George and the Smart Home",
-      "subtitle" : "A children's book",
+      "subtitle": "A children's book",
       "link": "https://george.davecross.co.uk/"
-    }, {
-      "title": "GitHub Actions Essentials",
-      "subtitle" : "A book for techies",
-      "link": "https://actions.davecross.co.uk/"
     }, {
       "title": "Books I've written",
       "link": "https://davecross.co.uk/books/"
     }]
   }, {
-    "title": "Writing",
+    "title": "Work with me",
+    "links": [{
+      "title": "Professional website",
+      "subtitle": "Perl programming, consultancy and training.",
+      "link": "https://davecross.co.uk/"
+    }, {
+      "title": "Learn with Dave Cross",
+      "subtitle": "Upcoming training and seminars",
+      "link": "https://learn.davecross.co.uk/"
+    }, {
+      "title": "Email",
+      "link": "mailto:dave@davecross.co.uk",
+      "subtitle": "Get in touch about a project, a course or a talk."
+    }]
+  }, {
+    "title": "Royal family trees",
+    "links": [{
+      "title": "Line of Succession",
+      "subtitle": "Who was next in line to the British throne on your birthday?",
+      "link": "https://lineofsuccession.co.uk/"
+    }, {
+      "title": "Royal Relations",
+      "subtitle": "Find out how two members of the royal family are related.",
+      "link": "https://rels.lineofsuccession.co.uk/"
+    }]
+  }, {
+    "title": "Blogs and talks",
     "links": [{
       "title": "Perl Hacks",
-      "subtitle": "Stuff about Perl",
+      "subtitle": "What I’ve learnt from writing Perl since the 1990s.",
       "link": "https://perlhacks.com/"
     }, {
+      "title": "Blog",
+      "link": "https://blog.dave.org.uk/",
+      "subtitle": "My personal blog. Everything else goes here."
+    }, {
       "title": "dev.to",
-      "subtitle": "A developer's blog",
+      "subtitle": "More of my writing about software development.",
       "link": "https://dev.to/davorg"
     }, {
+      "title": "Modern CSS Daily",
+      "subtitle": "A daily article about a modern CSS feature",
+      "link": "https://modern-css.davecross.co.uk/"
+    }, {
+      "title": "Talks",
+      "subtitle": "Various talks I've given (work in progress)",
+      "link": "https://talks.davecross.co.uk/"
+    }]
+  }, {
+    "title": "Stories and curiosities",
+    "links": [{
       "title": "The Horsell Transmissions",
       "subtitle": "Recovered Martian bureaucratic transmissions: Earth invaded, forms filed, microbes prevailed.",
       "link": "https://horsell.substack.com/"
+    }, {
+      "title": "It Came From Rockwell",
+      "subtitle": "About the Rockwell Space Shuttle advert in OMNI #1",
+      "link": "https://itcamefromrockwell.com/"
+    }]
+  }, {
+    "title": "Prints, T-shirts and sponsorship",
+    "links": [{
+      "title": "Etsy print store",
+      "link": "https://www.etsy.com/shop/printsfromdave"
+    }, {
+      "title": "Redbubble shop",
+      "subtitle": "T-shirts and stuff",
+      "link": "https://www.redbubble.com/people/davorg/"
+    }, {
+      "title": "GitHub Sponsor Page",
+      "link": "https://github.com/sponsors/davorg/"
     }]
   }],
-  "links": [{
-    "title": "Professional website",
-    "subtitle": "A good place to start if you think you might need my services",
-    "link": "https://davecross.co.uk/"
-  }, {
-    "title": "Modern CSS Daily",
-    "subtitle": "A daily article about a modern CSS feature",
-    "link": "https://modern-css.davecross.co.uk/"
-  }, {
-    "title": "Etsy print store",
-    "link": "https://www.etsy.com/shop/printsfromdave"
-  }, {
-    "title": "GitHub Sponsor Page",
-    "link": "https://github.com/sponsors/davorg/"
-  }, {
-    "title": "Talks",
-    "subtitle" : "Various talks I've given (work in progress)",
-    "link": "https://talks.davecross.co.uk/"
-  }, {
-    "title": "Royal Relations",
-    "subtitle" : "All one big happy family",
-    "link": "https://rels.lineofsuccession.co.uk/"
-  }, {
-    "title": "Line of Succession",
-    "subtitle": "See the British line of succession on dates in the past",
-    "link": "https://lineofsuccession.co.uk/"
-  }, {
-    "title" : "Redbubble shop",
-    "subtitle" : "T-shirts and stuff",
-    "link": "https://www.redbubble.com/people/davorg/"
-  }, {
-    "title": "Learn with Dave Cross",
-    "subtitle": "Upcoming training and seminars",
-    "link": "https://learn.davecross.co.uk/"
-  }, {
-    "title": "It Came From Rockwell",
-    "subtitle": "About the Rockwell Space Shuttle advert in OMNI #1",
-    "link": "https://itcamefromrockwell.com/"
-  }, {
-    "title": "Blog",
-    "link": "https://blog.dave.org.uk/"
-  }, {
-    "title": "Email",
-    "link": "mailto:dave@davecross.co.uk"
-  }]
+  "links": []
 }
